@@ -579,7 +579,7 @@ fun SudokuCell(
 }
 
 @Composable
-fun NumberButton(text: String, isErase: Boolean = false, modifier: Modifier = Modifier, onClick: () -> Unit) {
+fun NumberButton(text: String, modifier: Modifier = Modifier, isErase: Boolean = false, onClick: () -> Unit) {
     Button(
         onClick = onClick,
         modifier = modifier,
